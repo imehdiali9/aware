@@ -1,0 +1,1519 @@
+
+2023 Civil Engineering
+23-200-0101A | Core | Calculus
+23-200-0102A | Core | Engineering Chemistry
+23-200-0103A | Core | Engineering Graphics
+23-200-0104A | Core | Basic Civil Engineering
+23-200-0105A | Core | Basic Mechanical Engineering
+23-200-0106A | Core | Environmental and Life Sciences
+23-200-0107A | Core | Civil Engineering Workshop
+23-200-0108A | Core | Mechanical Engineering Workshop
+23-200-0201A | Core | Computer Programming and Problem Solving
+23-200-0202A | Core | Engineering Physics
+23-200-0203A | Core | Engineering Mechanics
+23-200-0204A | Core | Basic Electrical Engineering
+23-200-0205A | Core | Basic Electronics Engineering
+23-200-0206A | Core | Soft Skills Development
+23-200-0207A | Core | Computer Programming Laboratory
+23-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+23-200-0209A | Core | Language Laboratory
+23-200-0210A | Core | NSS/Nature conservation Activities/Yoga
+23-200-0301A | Core | Linear Algebra and Transform Techniques
+23-201-0302 | Core | Surveying –I
+23-201-0303 | Core | Strength of Materials
+23-201-0304 | Core | Concrete Technology
+23-201-0305 | Core | Fluid Mechanics –I
+23-201-0306 | Core | Building Technology and Functional Planning
+23-201-0307 | Core | Strength of Materials Testing Laboratory
+23-201-0308 | Core | Concrete Testing Laboratory
+23-201-0309 | Other / MOOC | Internship-1
+23-201-0310 | Minor | Civil Infrastructure Engineering
+23-200-0401A | Core | Complex Variables and Partial Differential Equations
+23-201-0402 | Core | Surveying –II
+23-201-0403 | Core | Analysis of Structures -I
+23-201-0404 | Core | Transportation Engineering -I
+23-201-0405 | Core | Fluid Mechanics II
+23-201-0406 | Core | Geotechnical Engineering -I
+23-200-0407 | Core | Universal Human Values
+23-201-0408 | Core | Survey Practices Laboratory
+23-201-0409 | Core | Fluid Mechanics Laboratory
+23-201-0410 | Minor | Concrete Technology- Theory and Practice
+23-201-0411 | Minor | MOOC-I: Broad Area- Sustainable Construction Practices
+23-201-0412 | Honours | Advanced Concrete Technology
+23-200-0501A | Core | Numerical and Statistical Methods
+23-201-0502 | Core | Design of Concrete Structures-I
+23-201-0503 | Core | Analysis of Structures -II
+23-201-0504 | Core | Transportation Engineering –II
+23-201-0505 | Core | Geotechnical Engineering -II
+23-201-0510 | Core | Geotechnical Engineering Laboratory
+23-201-0511 | Core | Transportation Engineering Laboratory
+23-201-0512 | Other / MOOC | Internship-II
+23-201-0513 | Minor | MOOC II: Broad Area- Disaster Management
+23-201-0514 | Honours | Subsurface Investigations and Instrumentation
+23-201-0515 | Honours | Research Methodology & IPR
+23-201-0506 | Elective | Precast Construction
+23-201-0507 | Elective | Traffic Engineering
+23-201-0508 | Elective | Engineering Seismology
+23-201-0509 | Elective | Disaster Management
+23-201-0601 | Core | Environmental Engineering –I
+23-201-0602 | Core | Design of Steel Structures
+23-201-0603 | Core | Advanced Methods of Structural Analysis
+23-201-0604 | Core | Water Resources and Irrigation Engineering
+23-201-0605 | Core | Construction Management
+23-201-0610 | Core | Environmental Engineering Laboratory
+23-201-0611 | Core | Mini Project-Architecture Design Studio
+23-201-0612 | Minor | MOOC-III: Broad Area-Building Services Engineering and Planning
+23-201-0613 | Minor | Mini Project
+23-201-0614 | Honours | MOOC-I: Broad Area- Contracts and Legal Aspects in Construction
+23-201-0615 | Honours | MOOC-II: Broad Area- Advanced Foundation Engineering
+23-201-0606 | Elective | Construction Engineering and Materials Management
+23-201-0607 | Elective | Pavement Analysis and Design
+23-201-0608 | Elective | Air Pollution Control and Management
+23-201-0609 | Elective | Machine Learning in Civil Engineering
+23-201-0701 | Core | Environmental Engineering – II
+23-201-0702 | Core | Quantity Surveying and Valuation
+23-201-0703 | Core | Design of Concrete Structures –II
+23-201-0712 | Core | Structural Design Studio
+23-201-0713 | Core | Structural Engineering and Building Technology Laboratory
+23-201-0714 | Core | Entrepreneurship Development
+23-201-0715 | Core | Project –Phase I
+23-201-0716 | Other / MOOC | Internship-III
+23-201-0717 | Honours | MOOC III – Broad Area: Finite Element Methods
+23-201-0704 | Elective | Ground Improvement Techniques
+23-201-0705 | Elective | Bridge Engineering
+23-201-0706 | Elective | River Engineering
+23-201-0707 | Elective | Architecture and Urban Planning
+23-201-0700 | Elective | MOOC approved by the Division
+23-201-0708 | Elective | Modern Construction Materials
+23-201-0709 | Elective | Housing Policy and Planning
+23-201-0710 | Elective | Industrial Waste Engineering and Management
+23-201-0711 | Elective | Non-destructive testing and Evaluation of Structures
+23-201-0818 | Core | Seminar
+23-201-0819 | Core | Project Phase II
+23-201-0820 | Other / MOOC | Comprehensive Viva Voce
+23-201-0801 | Elective | Design of special Structures
+23-201-0802 | Elective | Building Information Modelling
+23-201-0803 | Elective | Construction Safety and Fire Engineering
+23-201-0804 | Elective | Remote Sensing and GIS
+23-201-0805 | Elective | Construction Economics and Finance
+23-201-0806 | Elective | Retrofitting and Rehabilitation of Structures
+23-201-0807 | Elective | Geo-environmental Engineering
+23-201-0808 | Elective | Design of Hydraulic Structures
+23-201-0821 | Other / MOOC | Internship-IV
+23-201-0809 | Elective | Earthquake Engineering
+23-201-0810 | Elective | Design of Masonry Structures
+23-201-0811 | Elective | Watershed Management
+23-201-0812 | Elective | Solid Waste Management
+23-201-0813 | Elective | Building Services Engineering
+23-201-0814 | Elective | Environmental Impact Assessment
+23-201-0815 | Elective | Sustainable Built Environment
+23-201-0816 | Elective | Experimental Stress Analysis
+23-200-0817 | Elective | Constitutional Law
+
+2023 Computer Science and Engineering
+23-200-0101B | Core | Calculus
+23-200-0102B | Core | Engineering Physics
+23-200-0103B | Core | Introduction to Electronics Devices & Circuits
+23-200-0104B | Core | Introduction to Electrical Engineering
+23-200-0105B | Core | Computer Programming
+23-200-0106B | Core | Soft Skills Development
+23-200-0107B | Core | Computer Programming Laboratory
+23-200-0108B | Core | Basic Electrical Engineering Laboratory
+23-200-0109B | Core | Language Laboratory
+23-200-0110B | Core | NSS/Nature Conservation Activities/Yoga
+23-200-0201B | Core | Linear Algebra & Transform Techniques
+23-200-0202B | Core | Engineering Chemistry
+23-200-0203B | Core | Digital Electronics
+23-200-0204B | Core | Object Oriented Programming in C++
+23-200-0205B | Core | Introduction to Cyber Physical Systems
+23-200-0206B | Core | Environmental and Life Sciences
+23-200-0207B | Core | Digital Electronics Lab
+23-200-0208B | Core | Basic Electronics Lab
+23-200-0301B | Core | Differential Equation and Complex Variables
+23-202-0302 | Core | Computer Architecture and Organization
+23-202-0303 | Core | Discrete Computational Structures
+23-202-0304 | Core | Data Structures and Algorithms
+23-202-0305 | Core | Principles of Programming Languages
+23-202-0306 | Core | Automata Languages and Computations
+23-202-0307 | Core | Data Structures Laboratory
+23-202-0308 | Core | Object Oriented Programming Laboratory
+23-202-0309 | Other / MOOC | Internship-1
+23-202-0310 | Minor | Introduction to Python Programming
+23-200-0401B | Core | Numerical and Statistical Techniques
+23-202-0402 | Core | Operating Systems
+23-202-0403 | Core | Database Management Systems
+23-202-0404 | Core | Data and Computer Communication
+23-202-0405 | Core | Object Oriented Software Engineering
+23-202-0406 | Core | Microprocessors
+23-200-0407 | Core | Universal Human Values
+23-202-0408 | Core | Database Management Systems Laboratory
+23-202-0409 | Core | Operating System Laboratory
+23-202-0410 | Minor | Foundation for Machine Learning
+23-202-0411 | Honours | Python for Machine Learning
+23-202-0501 | Core | Mathematical Foundations for Machine Learning
+23-202-0502 | Core | System Programming
+23-202-0503 | Core | Data Mining
+23-202-0504 | Core | Computer Graphics
+23-202-0505 | Core | Advanced Microprocessors and Embedded Systems
+23-202-0510 | Core | Computer Graphics Laboratory
+23-202-0511 | Core | IoT and Embedded Systems Laboratory
+23-202-0512 | Other / MOOC | Internship-II
+23-202-0513 | Minor | MOOC I Broad Area: Applied Data Science
+23-202-0514 | Honours | Applied Machine Learning
+23-202-0506 | Elective | Web Technologies
+23-202-0507 | Elective | Software Project Management
+23-202-0508 | Elective | Embedded System Design
+23-202-0509 | Elective | Fundamentals of Cyber Security
+23-202-0601 | Core | Computer Networks
+23-202-0602 | Core | Compiler Construction
+23-202-0603 | Core | Analysis and Design of Algorithms
+23-202-0604 | Core | Artificial Intelligence
+23-202-0605 | Core | Cryptography and Network Security
+23-202-0610 | Core | Networks Laboratory
+23-202-0611 | Core | Mini Project
+23-202-0612 | Minor | MOOC II Broad area: Neural Networks and Machine Learning
+23-202-0613 | Honours | Optimization Techniques
+23-202-0614 | Honours | MOOC I Broad area: Recommender Systems
+23-202-0606 | Elective | Neural Networks and Deep Learning
+23-202-0607 | Elective | Internet of Things and Applications
+23-202-0608 | Elective | Biometric Technologies
+23-202-0609 | Elective | Cloud Computing
+23-200-0701 | Core | Principles of Management
+23-202-0702 | Core | Advanced Architecture a n d Parallel Processing
+23-202-0703 | Core | Big Data Analytics
+23-202-0712 | Core | Language Processors Laboratory
+23-202-0713 | Core | Data Analytics Laboratory
+23-202-0714 | Core | Entrepreneurship Development
+23-202-0715 | Core | Project Phase-I
+23-202-0716 | Other / MOOC | Internship-III
+23-202-0717 | Minor | MOOC III Broad area: Deep Learning with Python and Keras
+23-202-0718 | Minor | Mini Project
+23-202-0719 | Honours | MOOC II Reinforcement Learning using Python
+23-202-0704 | Elective | Block Chain Technologies
+23-202-0705 | Elective | Distributed Computing
+23-202-0706 | Elective | Digital Image Processing
+23-202-0707 | Elective | Information Retrieval
+23-202-0708 | Elective | Mobile Application Development
+23-202-0709 | Elective | System Modeling and Simulation
+23-202-0710 | Elective | Cyber Law and Ethics
+23-202-0711 | Elective | Business Intelligence and Analytics
+23-202-0818 | Core | Seminar
+23-202-0819 | Core | Project Phase- II
+23-202-0820 | Other / MOOC | Comprehensive Viva Voce
+23-202-0823 | Honours | MOOC III Image Analysis using Deep Learning
+23-202-0821 | Other / MOOC | Internship-IV
+23-202-0801 | Elective | Randomized Algorithms
+23-202-0802 | Elective | Augmented Reality
+23-202-0803 | Elective | Computational Linguistics
+23-202-0804 | Elective | Advanced Graph Theory
+23-202-0805 | Elective | Computer Vision
+23-202-0806 | Elective | Agent Based Intelligent System
+23-202-0807 | Elective | Cloud Security
+23-202-0808 | Elective | Social Network Analysis
+23-202-0809 | Elective | Natural Language Processing
+23-202-0810 | Elective | Generative Artificial Intelligence
+23-202-0811 | Elective | Pattern Recognition
+23-202-0812 | Elective | Real Time Data Analysis
+23-202-0813 | Elective | Advanced Compiler Design and Optimization
+23-202-0814 | Elective | Ethical Hacking
+23-202-0815 | Elective | Cyberspace and Information System Security
+23-202-0816 | Elective | Soft Computing
+23-202-0817 | Elective | Internet of Things
+23-200-0818 | Elective | Constitutional Law
+
+2023 Electrical and Electronics Engineering
+23-200-0101B | Core | Calculus
+23-200-0102B | Core | Engineering Physics
+23-200-0103B | Core | Introduction to Electronic devices & Circuits
+23-200-0104B | Core | Introduction to Electrical Engineering
+23-200-0105B | Core | Computer programming
+23-200-0106B | Core | Soft Skills Development
+23-200-0107B | Core | Computer Programming Laboratory
+23-200-0108B | Core | Basic Electrical Engineering Laboratory
+23-200-0109B | Core | Language Laboratory
+23-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+23-200-0201B | Core | Linear Algebra & Transform Techniques
+23-200-0202B | Core | Engineering Chemistry
+23-200-0203B | Core | Digital Electronics
+23-200-0204B | Core | Object Oriented Programming in C++
+23-200-0205B | Core | Introduction to Cyber Physical Systems
+23-200-0206B | Core | Environmental and Life Sciences
+23-200-0207B | Core | Digital electronics Lab
+23-200-0208B | Core | Basic Electronics Lab
+23-200-0301B | Core | Differential Equations and Complex Variables
+23-209-0302 | Core | Electrical Machines-I
+23-209-0303 | Core | Circuits and Networks
+23-209-0304 | Core | Measurements and Instrumentation
+23-209-0305 | Core | Analog Integrated Circuits I
+23-209-0306 | Core | Microprocessor and Microcontroller Based systems
+23-209-0307 | Core | Measurements and Instrumentation Laboratory
+23-209-0308 | Core | Cyber Physical Systems Laboratory
+23-209-0309 | Other / MOOC | Internship-1
+23-209-0310 | Minor | Fundamentals of Electrical Machines
+23-209-0311 | Minor | Control System for Smart Mobility
+23-200-0401B | Core | Numerical and Statistical Techniques
+23-209-0402 | Core | Signals and Systems
+23-209-0403 | Core | Electrical Machines-II
+23-209-0404 | Core | Power Electronics
+23-209-0405 | Core | Electro Magnetic Theory
+23-209-0406 | Core | Analog Integrated Circuits II
+23-200-0407 | Core | Universal Human Values
+23-209-0408 | Core | Electrical Machines Laboratory -I
+23-209-0409 | Core | Analog Integrated Circuits Laboratory
+23-209-0410 | Minor | MOOC-I: Broad Area – Power Electronics and Drives
+23-209-0411 | Honours | Digital simulation of Power Electronic Systems
+23-209-0412 | Honours | MOOC-I: Broad Area - Advanced Digital System design
+23-209-0501 | Core | Power Semiconductor Drives
+23-209-0502 | Core | Control Systems I
+23-209-0503 | Core | Renewable Energy Sources
+23-209-0504 | Core | Digital Signal Processing
+23-209-0505 | Core | Power Systems-I
+23-209-0510 | Core | Power Electronics Laboratory
+23-209-0511 | Core | Electrical Machines Laboratory -II
+23-209-0512 | Other / MOOC | Internship-II
+23-209-0513 | Minor | MOOC-II Broad Area - Communication Systems for e- Mobility
+23-209-0514 | Honours | Design of Solar Photovoltaic Systems.
+23-209-0515 | Honours | MOOC - II Broad Area- Advanced Power Electronics and Control
+23-209-0506 | Elective | Industrial Automation
+23-209-0507 | Elective | Special Electric Machines
+23-209-0508 | Elective | Electrical Safety
+23-209-0509 | Elective | Data Structures and Algorithms
+23-209-0601 | Core | Power Systems-II
+23-209-0602 | Core | Control Systems-II
+23-209-0603 | Core | Electric Vehicles
+23-209-0604 | Core | Machine Learning
+23-209-0605 | Core | VLSI design
+23-209-0610 | Core | Mini Project
+23-209-0611 | Core | Power Systems Laboratory
+23-209-0612 | Minor | MOOC-III Broad Area: Fundamentals of Electric Vehicles
+23-209-0613 | Minor | Mini project (Minor)
+23-209-0614 | Honours | MOOC-III Broad Area - Research Methodology
+23-209-0606 | Elective | Big Data Analytics
+23-209-0607 | Elective | Power Quality
+23-209-0608 | Elective | Cryptography and Network Security
+23-209-0609 | Elective | Distributed Generation and Control
+23-200-0701 | Core | Principles of Management
+23-209-0702 | Core | Electrical System Design
+23-209-0703 | Core | Communication Engineering
+23-209-0712 | Core | Computer Aided Design Laboratory
+23-209-0713 | Core | Control Systems Laboratory
+23-209-0714 | Core | Entrepreneurship Development
+23-209-0715 | Core | Project Phase I
+23-209-0716 | Other / MOOC | Internship-III
+23-209-0717 | Honours | Power System Operation and Control
+23-209-0704 | Elective | Introduction to Unmanned Aerial Vehicles
+23-209-0705 | Elective | Smart Grid Technologies and Applications
+23-209-0706 | Elective | Soft Computing Techniques
+23-209-0707 | Elective | HVDC and FACTS
+23-209-0708 | Elective | Industrial Instrumentation
+23-209-0709 | Elective | Design of Electrical Systems
+23-209-0710 | Elective | Energy Conservation and Management
+23-209-0711 | Elective | Universal Human Values – Undivided Society and Human Order
+23-209-0818 | Core | Seminar
+23-209-0819 | Core | Project Phase II
+23-209-0820 | Other / MOOC | Comprehensive Viva Voce
+23-209-0821 | Other / MOOC | Internship-IV
+23-209-0801 | Elective | Energy Storage Systems
+23-209-0802 | Elective | Robotics and Automation
+23-209-0803 | Elective | Cyber Security
+23-209-0804 | Elective | Energy Auditing and Analysis
+23-209-0805 | Elective | Electrical Engineering Materials
+23-209-0806 | Elective | Digital Image Processing
+23-209-0807 | Elective | Restructured Power Systems
+23-209-0808 | Elective | Sustainability for Engineers
+23-209-0809 | Elective | Process control
+23-209-0810 | Elective | Computer Communication and Networking
+23-209-0811 | Elective | Illumination Technology
+23-209-0812 | Elective | Block chain technology
+23-209-0816 | Elective | and
+23-209-0813 | Elective | Statistical Methods for Engineers
+23-209-0814 | Elective | Self-Awareness and Integral development
+23-209-0815 | Elective | Biomedical Instrumentation
+23-200-0817 | Elective | Constitutional Law
+
+2023 Electronics and Communication Engineering
+23-200-0101B | Core | Calculus
+23-200-0102B | Core | Engineering Physics
+23-200-0103B | Core | Introduction to Electronic devices & Circuits
+23-200-0104B | Core | Introduction to Electrical Engineering
+23-200-0105B | Core | Computer programming
+23-200-0106B | Core | Soft Skills Development
+23-200-0107B | Core | Computer Programming Laboratory
+23-200-0108B | Core | Basic Electrical Engineering laboratory
+23-200-0109B | Core | Language Laboratory
+23-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+23-200-0201B | Core | Linear Algebra & Transform Techniques
+23-200-0202B | Core | Engineering Chemistry
+23-200-0203B | Core | Digital Electronics
+23-200-0204B | Core | Object Oriented Programming in C++
+23-200-0205B | Core | Introduction to Cyber Physical Systems
+23-200-0206B | Core | Environmental and Life Sciences
+23-200-0207B | Core | Digital Electronics Lab
+23-200-0208B | Core | Basic Electronics Lab
+23-200-0301B | Core | Differential Equations and Complex Variables
+23-203-0302 | Core | Network Theory
+23-203-0303 | Core | Electronic Circuits
+23-203-0304 | Core | Digital System Design
+23-203-0305 | Core | Microprocessors and Microcontrollers
+23-203-0306 | Core | Solid State Devices
+23-203-0307 | Core | Electronic Circuits Laboratory
+23-203-0308 | Core | Digital Systems & Programming Laboratory
+23-203-0309 | Other / MOOC | Internship-1
+23-203-0310 | Minor | Principles of Communication
+23-200-0401B | Core | Numerical and Statistical Techniques
+23-203-0402 | Core | Analog integrated Circuits
+23-203-0403 | Core | Signals & Systems
+23-203-0404 | Core | Electromagnetic Theory
+23-203-0405 | Core | Introduction to Communication Engineering
+23-203-0406 | Core | Python for Machine Learning Applications
+23-200-0407 | Core | Universal Human Values
+23-203-0408 | Core | Mini Project
+23-203-0409 | Core | Analog Integrated Circuit Laboratory
+23-203-0410 | Minor | Signal Processing
+23-203-0411 | Minor | MOOC 1 –Broad area: Sensors and Actuators
+23-203-0412 | Honours | MOOC 1: Microelectronic fabrication process
+23-203-0501 | Core | Embedded Systems
+23-203-0502 | Core | Microwave Engineering
+23-203-0503 | Core | Digital Communication Engineering
+23-203-0504 | Core | VLSI design
+23-203-0505 | Core | Digital Signal Processing
+23-203-0510 | Core | Digital Signal Processing Laboratory
+23-203-0511 | Core | Communication Laboratory
+23-203-0512 | Other / MOOC | Internship-II
+23-203-0513 | Minor | Mini Project
+23-203-0514 | Minor | MOOC 2 –Broad area: Embedded Systems
+23-203-0515 | Honours | Low Power VLSI
+23-203-0506 | Elective | FPGA Based System Design using Verilog HDL
+23-203-0507 | Elective | Power Electronics
+23-203-0508 | Elective | Computer Organization and Architecture
+23-203-0509 | Elective | Optical Fiber Communication
+23-203-0601 | Core | Information theory and Coding
+23-203-0602 | Core | Digital Image Processing
+23-203-0603 | Core | Control System
+23-203-0604 | Core | Antenna Theory
+23-203-0613 | Core | Minor Project based on embedded systems
+23-203-0614 | Minor | Microwave Engineering Laboratory
+23-203-0615 | Minor | MOOC 3 –Broad area: Machine Learning
+23-203-0616 | Honours | Digital Image Forensics
+23-203-0617 | Honours | MOOC 2: Circuit Analysis for analog designers
+23-203-0605 | Elective | Introduction to Machine Learning
+23-203-0606 | Elective | Satellite Communication
+23-203-0607 | Elective | Flexible Electronics
+23-203-0608 | Elective | Electronic Measurements & Instrumentation
+23-203-0609 | Elective | Advanced Digital System Design
+23-203-0610 | Elective | Communication Systems
+23-203-0611 | Elective | Non-Conventional Sources of Energy
+23-203-0612 | Elective | MEMS and NEMS
+23-200-0701 | Core | Principles of Management
+23-203-0702 | Core | Wireless Communication
+23-203-0714 | Core | Entrepreneurship Development
+23-203-0715 | Core | Seminar
+23-203-0716 | Core | Project phase I
+23-203-0717 | Other / MOOC | Internship-III
+23-203-0718 | Honours | Radar Signal Processing
+23-203-0719 | Honours | MOOC 3: Wireless Sensor Networks
+23-203-0703 | Elective | IoT based System Design
+23-203-0704 | Elective | Computational Electromagnetics
+23-203-0705 | Elective | Device Modelling
+23-203-0706 | Elective | Adaptive Signal Processing
+23-203-0707 | Elective | Digital Integrated Circuit Design
+23-203-0708 | Elective | Deep learning for Computer Vision
+23-203-0709 | Elective | 5G Communication Techniques
+23-203-0710 | Elective | RF Circuit Design
+23-203-0711 | Elective | Designing with ARM Microcontroller
+23-203-0712 | Elective | Electronic Product Design
+23-203-0713 | Elective | Intellectual Property Rights
+23-203-0813 | Core | Project phase II
+23-203-0814 | Other / MOOC | Comprehensive Viva Voce
+23-203-0815 | Other / MOOC | Internship-IV
+23-203-0805 | Elective | Multimedia Communication System
+23-203-0806 | Elective | Electromagnetic Interference and Compatibility
+23-203-0807 | Elective | ASIC Design
+23-203-0808 | Elective | Electric Vehicle Design
+23-203-0809 | Elective | Artificial Intelligence & Robotics
+23-203-0810 | Elective | Multirate signal processing
+23-203-0811 | Elective | Optimization Techniques & Algorithm
+23-203-0812 | Elective | Bio-Informatics
+23-200-0817 | Elective | Constitutional Law
+23-203-0801 | Elective | Computer Communication and Networking
+23-203-0802 | Elective | Systems Engineering
+23-203-0803 | Elective | Neuro-Fuzzy Systems
+23-203-0804 | Elective | Memory and Interconnects
+
+2023 Information Technology
+23-200-0101B | Core | Calculus
+23-200-0102B | Core | Engineering Physics
+23-200-0103B | Core | Introduction to Electronics devices & Circuits
+23-200-0104B | Core | Introduction to Electrical Engineering
+23-200-0105B | Core | Computer programming
+23-200-0106B | Core | Soft Skills Development
+23-200-0107B | Core | Computer Programming Laboratory
+23-200-0108B | Core | Basic Electrical Engineering laboratory
+23-200-0109B | Core | Language Laboratory
+23-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+23-200-0201B | Core | Linear Algebra & Transform Techniques
+23-200-0202B | Core | Engineering Chemistry
+23-200-0203B | Core | Digital Electronics
+23-200-0204B | Core | Object Oriented Programming in C++
+23-200-0205B | Core | Introduction to Cyber Physical Systems
+23-200-0206B | Core | Environmental and Life Sciences
+23-200-0207B | Core | Digital Electronics Lab
+23-200-0208B | Core | Basic Electronics Lab
+23-200-0301B | Core | Differential Equations and Complex Variables
+23-204-0302 | Core | Internet Programming
+23-204-0303 | Core | Discrete Computational Structures
+23-204-0304 | Core | Database Management Systems
+23-204-0305 | Core | Data Structures and Algorithms in C++
+23-204-0306 | Core | Computer Organization & Architecture
+23-204-0307 | Core | Hardware Design & CPS Laboratory
+23-204-0308 | Core | Data Structures in C++ Laboratory
+23-204-0309 | Other / MOOC | Internship-I
+23-204-0310 | Minor | Foundations of Data Management and Structures.
+23-204-0311 | Minor | MOOC(Minor) Broad Area: Web Designing Technologies
+23-200-0401B | Core | Numerical and Statistical Techniques
+23-204-0402 | Core | Data Communication
+23-204-0403 | Core | Operating Systems
+23-204-0404 | Core | Software Engineering
+23-204-0405 | Core | Formal Languages and Automata Theory
+23-204-0406 | Core | Design and Analysis of Algorithms
+23-200-0407 | Core | Universal Human Values
+23-204-0408 | Core | Operating Systems Lab
+23-204-0409 | Core | Mini Project– DBMS based
+23-204-0410 | Minor | MOOC Broad Area: Introduction to Data Communications and Networking
+23-204-0411 | Honours | Computational Thinking
+23-204-0501 | Core | Compiler Design
+23-204-0502 | Core | Software Design and Architecture
+23-204-0503 | Core | Internet of Things
+23-204-0504 | Core | Big Data Analytics
+23-204-0505 | Core | Internet Architecture & Design
+23-204-0510 | Core | Networking & Edge Computing Lab
+23-204-0511 | Core | Software Engineering Lab
+23-204-0512 | Other / MOOC | Internship-II
+23-204-0513 | Minor | Big Data Analytics and Machine Learning
+23-204-0514 | Honours | Research Methodology and Intellectual Property Rights
+23-204-0515 | Honours | MOOC 1 Broad Area: Data Engineering and Analytics
+23-204-0506 | Elective | Augmented Reality
+23-204-0507 | Elective | Digital marketing
+23-204-0508 | Elective | Digital Canvas
+23-204-0509 | Elective | Artificial Intelligence & Machine Learning
+23-204-0601 | Core | Agile Project Methodology
+23-204-0602 | Core | Data Security and Cryptography
+23-204-0603 | Core | Deep Learning
+23-204-0604 | Core | Cloud Computing
+23-204-0605 | Core | Design and Development Mobile Application
+23-204-0610 | Core | Cloud and Data Analytics Laboratory
+23-204-0611 | Core | Mini Project – Mobile App Development
+23-204-0612 | Minor | MOOC Broad Area: Cloud Computing
+23-204-0606 | Elective | DevOps Engineering
+23-204-0607 | Elective | Mobile Computing Technology
+23-204-0608 | Elective | Recommender System
+23-204-0609 | Elective | Mining of Massive Datasets
+23-204-0701 | Core | Financial Management & E-banking
+23-204-0702 | Core | Design Thinking and Innovations
+23-204-0703 | Core | Computer Graphics and Visual Computing
+23-204-0712 | Core | Computer Graphics Laboratory
+23-204-0713 | Core | Mini Project – Multimedia Project
+23-204-0714 | Core | Entrepreneurship Development
+23-204-0715 | Core | Project Phase I
+23-204-0716 | Other / MOOC | Internship-III
+23-204-0717 | Minor | Mini Project: Cloud Computing Project for Big Data Analytics
+23-204-0704 | Elective | Industrial Management
+23-204-0705 | Elective | Generative AI
+23-204-0706 | Elective | Quantum Computing
+23-204-0707 | Elective | Prompt Engineering
+23-204-0708 | Elective | Educational Technology
+23-204-0709 | Elective | Game Design
+23-204-0710 | Elective | Multimedia Computing
+23-204-0711 | Elective | Web Mining
+23-204-0818 | Core | Seminar
+23-204-0819 | Core | Project Phase - II
+23-204-0820 | Other / MOOC | Comprehensive Viva Voce
+23-204-0821 | Other / MOOC | Internship-IV
+23-204-0801 | Elective | Block Chain Technology
+23-204-0802 | Elective | Robotic Process Automation
+23-204-0803 | Elective | Patents and Intellectual Property Rights
+23-204-0804 | Elective | Cyber Laws and Information Security
+23-204-0805 | Elective | Software Quality and Testing
+23-204-0806 | Elective | Electronic Business and Services
+23-204-0807 | Elective | Research Methodology
+23-204-0808 | Elective | Cognitive Computing
+23-204-0809 | Elective | Digital Twin Technology
+23-204-0810 | Elective | Wireless Networking
+23-204-0811 | Elective | Computer Vision and Transformers
+23-204-0812 | Elective | Real Time System
+23-204-0813 | Elective | Software Project Management
+23-204-0814 | Elective | Social Computing
+23-204-0815 | Elective | Ethical Hackings
+23-204-0816 | Elective | ARM Processor Technology
+23-200-0817 | Elective | Constitutional Law
+
+2023 Mechanical Engineering
+23-200-0101A | Core | Calculus
+23-200-0102A | Core | Engineering Chemistry
+23-200-0103A | Core | Engineering Graphics
+23-200-0104A | Core | Basic Civil Engineering
+23-200-0105A | Core | Basic Mechanical Engineering
+23-200-0106A | Core | Environmental and Life Sciences
+23-200-0107A | Core | Civil Engineering Workshop
+23-200-0108A | Core | Mechanical Engineering Workshop
+23-200-0201A | Core | Computer Programming and Problem Solving
+23-200-0202A | Core | Engineering Physics
+23-200-0203A | Core | Engineering Mechanics
+23-200-0204A | Core | Basic Electrical Engineering
+23-200-0205A | Core | Basic Electronics Engineering
+23-200-0206A | Core | Soft Skills Development
+23-200-0207A | Core | Computer Programming Laboratory
+23-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+23-200-0209A | Core | Language Laboratory
+23-200-0210A | Core | NSS/Nature Conservation Activities/Yoga
+23-200-0301A | Core | Linear Algebra and Transform Techniques
+23-205-0302 | Core | Electrical Technology
+23-205-0303 | Core | Mechanics of Solids
+23-205-0304 | Core | Fluid Mechanics and Hydraulic Machinery
+23-205-0305 | Core | Metallurgy and Materials Science
+23-205-0306 | Core | Machine Drawing
+23-205-0307 | Core | Strength of Materials Laboratory
+23-205-0308 | Core | Fluid Mechanics Laboratory
+23-205-0309 | Other / MOOC | Internship-I
+23-205-0310 | Minor | Computer-Aided Machine Drawing
+23-205-0311 | Minor | Introduction to Materials and Processing
+23-200-0401A | Core | Complex Variables and Partial Differential Equations
+23-205-0402 | Core | Metrology and Instrumentation
+23-205-0403 | Core | Mechatronics
+23-205-0404 | Core | Applied Thermodynamics
+23-205-0405 | Core | Principles of Management and Industrial Engineering
+23-205-0406 | Core | Manufacturing Processes
+23-200-0407 | Core | Universal Human Values
+23-205-0408 | Core | Metrology and Automation Laboratory
+23-205-0409 | Core | Hydraulic Machinery Laboratory
+23-205-0410 | Minor | MOOC: Broad Area- Thermal and Fluid Engineering
+23-205-0411 | Honours | Multibody Dynamics
+23-205-0412 | Honours | MOOC: Broad Area- Advanced Thermal and Fluid Engineering
+23-200-0501A | Core | Numerical and Statistical Methods
+23-205-0502 | Core | Mechanics of Machinery
+23-205-0503 | Core | Machine Tools
+23-205-0504 | Core | Thermal Engineering
+23-205-0505 | Core | Advanced Manufacturing Technology
+23-205-0510 | Core | Computational Methods Laboratory
+23-205-0511 | Core | Machine Shop- I
+23-205-0512 | Other / MOOC | Internship- II
+23-205-0513 | Minor | MOOC: Broad Area- Mechanical Design and Development
+23-205-0514 | Honours | Theory of Plasticity and Metal Forming
+23-205-0515 | Honours | MOOC: Broad Area- Advanced Manufacturing
+23-205-0506 | Elective | Additive Manufacturing
+23-205-0507 | Elective | Operations Management
+23-205-0508 | Elective | Advanced Thermodynamics
+23-205-0509 | Elective | Advanced Mechanics of Solids
+23-205-0601 | Core | Dynamics of Machinery
+23-205-0602 | Core | Design of Machine Elements- I
+23-205-0603 | Core | Compressible Fluid Flow
+23-205-0604 | Core | Heat and Mass Transfer
+23-205-0605 | Core | Computer-Aided Design and Analysis
+23-205-0610 | Core | Machine Shop- II
+23-205-0611 | Core | Thermal Engineering Laboratory
+23-205-0612 | Minor | MOOC: Broad Area- Manufacturing and Production Management
+23-205-0613 | Minor | Mini Project
+23-205-0614 | Honours | MOOC: Broad Area- Advanced Design and Analysis
+23-205-0606 | Elective | Advanced Fluid Mechanics
+23-205-0607 | Elective | Artificial Intelligence and Machine Learning for Mechanical Engineers
+23-205-0608 | Elective | Finite Element Methods for Engineers
+23-205-0609 | Elective | Quality Engineering and Management
+23-205-0701 | Core | Refrigeration and Air Conditioning
+23-205-0702 | Core | Vibration and Noise Control
+23-205-0703 | Core | Design of Machine Elements II
+23-205-0712 | Core | Heat and Mass Transfer Laboratory
+23-205-0713 | Core | CAD and Analysis Laboratory
+23-205-0714 | Core | Entrepreneurship Development
+23-205-0715 | Core | Project Phase I
+23-205-0716 | Other / MOOC | Internship-III
+23-205-0717 | Honours | Introduction to Statistical Thermodynamics and Molecular Dynamics
+23-205-0704 | Elective | Automobile Engineering
+23-205-0705 | Elective | Robot Kinematics and Dynamics
+23-205-0706 | Elective | Supply Chain Management
+23-205-0707 | Elective | Aerospace Engineering
+23-205-0700 | Elective | MOOC approved by the Division
+23-205-0708 | Elective | Energy Conservation and Environmental Protection
+23-205-0709 | Elective | Project Management
+23-205-0710 | Core | HRD and Organisational Behaviour
+23-205-0711 | Core | Fundamentals of Combustion And Pollution
+23-205-0818 | Core | Seminar
+23-205-0819 | Core | Project Phase- II
+23-205-0820 | Other / MOOC | Comprehensive Viva Voce
+23-205-0821 | Other / MOOC | Internship-IV
+23-205-0801 | Elective | Mechanical Behaviour of Materials
+23-205-0802 | Elective | Operations Research
+23-205-0803 | Elective | Cryogenic Engineering
+23-205-0804 | Elective | Hydraulic and Pneumatic Drives
+23-205-0805 | Elective | Materials Management
+23-205-0806 | Elective | Nano Technology and Surface Engineering
+23-205-0807 | Elective | Convection and Two-Phase Flows
+23-205-0808 | Elective | Propulsion Engineering
+23-205-0809 | Elective | Energy Engineering
+23-205-0810 | Elective | Nondestructive Testing Techniques
+23-205-0811 | Elective | Computational Fluid Dynamics
+23-205-0812 | Elective | Mechanical Estimation and Costing
+23-205-0813 | Elective | Corrosion Engineering
+23-205-0814 | Elective | Engineering Economics, Estimation and Costing
+23-205-0815 | Elective | Renewable Energy Engineering
+23-205-0816 | Elective | Smart Materials
+23-200-0817 | Elective | Constitutional Law
+
+2023 Safety and Fire Engineering
+23-200-0101A | Core | Calculus
+23-200-0102A | Core | Engineering Chemistry
+23-200-0103A | Core | Engineering Graphics
+23-200-0104A | Core | Basic Civil Engineering
+23-200-0105A | Core | Basic Mechanical Engineering
+23-200-0106A | Core | Environmental and Life Sciences
+23-200-0107A | Core | Civil Engineering Workshop
+23-200-0108A | Core | Mechanical Engineering Workshop
+23-200-0201A | Core | Computer Programming and Problem Solving
+23-200-0202A | Core | Engineering Physics
+23-200-0203A | Core | Engineering Mechanics
+23-200-0204A | Core | Basic Electrical Engineering
+23-200-0205A | Core | Basic Electronics Engineering
+23-200-0206A | Core | Soft Skills Development
+23-200-0207A | Core | Computer Programming Laboratory
+23-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+23-200-0209A | Core | Language Laboratory
+23-200-0210A | Core | NSS/Nature Conservation Activities/Yoga
+23-200-0301A | Core | Linear Algebra & Transform Techniques
+23-206-0302 | Core | Chemical Process Principles
+23-206-0303 | Core | Engineering Fluid Mechanics and Introduction to CFD
+23-206-0304 | Core | Fire Engineering Fundamentals
+23-206-0305 | Core | Occupational Safety and Industrial Hygiene
+23-206-0306 | Core | Principles of Safety Management
+23-206-0307 | Core | Fluid Mechanics and Machinery Laboratory
+23-206-0308 | Core | Industrial Hygiene Laboratory
+23-206-0309 | Other / MOOC | Internship-1
+23-206-0310 | Minor | Principles of Health, Safety and Environmental Management (class room)
+23-200-0401A | Core | Complex Variables and Partial Differential Equations
+23-206-0402 | Core | Heat Transfer Operations
+23-206-0403 | Core | Strength of Materials
+23-206-0404 | Core | Planning and Design of Fire Protection Systems
+23-206-0405 | Core | Electrical Technology and Safety
+23-206-0406 | Core | Manufacturing Processes
+23-200-0407 | Core | Universal Human Values HSM C
+23-206-0408 | Core | Strength of Materials Laboratory
+23-206-0409 | Core | Electrical Technology Laboratory
+23-206-0410 | Minor | Fire Protection Engineering (class room)
+23-206-0411 | Minor | MOOC I (Broad area: Safety Engineering and Management)
+23-206-0412 | Honours | Soft computing Techniques for Safety Engineering ( class room)
+23-206-0413 | Honours | MOOC I
+23-200-0501A | Core | Numerical and Statistical Methods
+23-206-0502 | Core | Mass Transfer Operations
+23-206-0503 | Core | Principles of Engineering Design
+23-206-0504 | Core | Structural Fire Safety
+23-206-0505 | Core | Chemical Technology and Reaction Engineering
+23-206-0510 | Core | Computer Applications in Safety and Fire Engineering Laboratory I
+23-206-0511 | Core | Fire Safety Training
+23-206-0512 | Other / MOOC | Internship-II
+23-206-0513 | Minor | MOOC II (Broad area: Occupational health and Environmental management)
+23-206-0514 | Honours | Research methodology and IPR
+23-206-0515 | Honours | MOOC II 3 100
+23-206-0506 | Elective | Aviation Safety and Safety of Space Missions
+23-206-0507 | Elective | Hazard Control in Manufacturing
+23-206-0508 | Elective | Safety in Fireworks Industry
+23-206-0509 | Elective | Introduction to process plant security
+23-206-0601 | Core | Legal Aspects of HSE
+23-206-0602 | Core | IOT based Process Instrumentation and Control
+23-206-0603 | Core | Chemical Process Safety
+23-206-0604 | Core | Life Safety in Building Fire
+23-206-0605 | Core | Environmental Engineering and Management
+23-206-0610 | Core | Computer Applications in Safety and Fire Engineering Laboratory II
+23-206-0611 | Core | Machine Shop
+23-206-0612 | Minor | Mini Project -
+23-206-0613 | Minor | MOOC II (Broad area: Fire Engineering) 3
+23-206-0614 | Honours | MOOC III
+23-206-0606 | Elective | Safety in Petroleum and Petrochemical Industries
+23-206-0607 | Elective | Food and Bio-safety
+23-206-0608 | Elective | Fault Detection and Diagnosis
+23-206-0609 | Elective | Explosive Engineering and Safety
+23-206-0701 | Core | Hazard Identification and Risk Assessment
+23-206-0702 | Core | Disaster Management
+23-206-0703 | Core | Safety in Construction
+23-206-0712 | Core | Chemical and Environmental Engineering Laboratory
+23-206-0713 | Core | Fire Engineering Laboratory
+23-206-0714 | Core | Entrepreneurship Development
+23-206-0715 | Core | Project Phase I
+23-206-0716 | Other / MOOC | Internship-III
+23-206-0717 | Honours | Dynamic Risk Analysis (class room)
+23-206-0704 | Elective | HSE Aspects of Fertiliser Industry
+23-206-0705 | Elective | Transportation Systems and Safety
+23-206-0706 | Elective | Principles of Industrial Management
+23-206-0707 | Elective | Industrial Ecology
+23-206-0708 | Elective | Industrial Psychology
+23-206-0709 | Elective | Entrepreneurship and small Business Enterprises
+23-206-0710 | Elective | Science and Technology for Nano materials
+23-206-0711 | Elective | Energy management and conservation.
+23-206-0818 | Core | Seminar
+23-206-0819 | Core | Project Phase II
+23-206-0820 | Other / MOOC | Comprehensive Viva Voce
+23-206-0821 | Other / MOOC | Internship-IV
+23-206-0801 | Elective | Advanced Safety Engineering and Management
+23-206-0802 | Elective | Functional Safety Engineering
+23-206-0803 | Elective | Incident Investigation Techniques
+23-206-0804 | Elective | System Safety Engineering
+23-206-0805 | Elective | Human Factors Engineering
+23-206-0806 | Elective | Operations Research
+23-206-0807 | Elective | Advanced Fire Dynamics
+23-206-0808 | Elective | Environmental Risk and Impact Assessment
+23-206-0809 | Elective | Introduction to Occupational Epidemiology
+23-206-0810 | Elective | Quality Management Systems and Procedures
+23-206-0811 | Elective | Applications of IOT and AI in safety engineering
+23-206-0812 | Elective | Reliability Engineering
+23-206-0816 | Elective | and
+23-206-0813 | Elective | Non-destructive Testing Methods
+23-206-0814 | Elective | Automobile engineering and safety
+23-206-0815 | Elective | Safety, Fire and Environmental Management
+23-200-0817 | Elective | Constitutional Law
+
+2025 Civil Engineering
+25-200-0101A | Core | Calculus
+25-200-0102A | Core | Engineering Chemistry
+25-200-0103A | Core | Engineering Graphics
+25-200-0104A | Core | Basic Civil Engineering
+25-200-0105A | Core | Basic Mechanical Engineering
+25-200-0106A | Core | Environmental and Life Sciences
+25-200-0107A | Core | Civil Engineering Workshop
+25-200-0108A | Core | Mechanical Engineering Workshop
+25-200-0201A | Core | Computer Programming and Problem Solving
+25-200-0202A | Core | Engineering Physics
+25-200-0203A | Core | Engineering Mechanics
+25-200-0204A | Core | Basic Electrical Engineering
+25-200-0205A | Core | Basic Electronics Engineering
+25-200-0206A | Core | Soft Skills Development
+25-200-0207A | Core | Computer Programming Laboratory
+25-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+25-200-0209A | Core | Language Laboratory
+25-200-0210A | Core | NSS/Nature conservation Activities/Yoga
+25-200-0301A | Core | Linear Algebra and Transform Techniques
+25-201-0302 | Core | Surveying –I
+25-201-0303 | Core | Strength of Materials
+25-201-0304 | Core | Concrete Technology
+25-201-0305 | Core | Fluid Mechanics –I
+25-201-0306 | Core | Building Technology and Functional Planning
+25-201-0307 | Core | Strength of Materials Testing Laboratory
+25-201-0308 | Core | Concrete Testing Laboratory
+25-201-0309 | Other / MOOC | Internship-1
+25-201-0310 | Minor | Civil Infrastructure Engineering
+25-200-0401A | Core | Complex Variables and Partial Differential Equations
+25-201-0402 | Core | Surveying –II
+25-201-0403 | Core | Analysis of Structures -I
+25-201-0404 | Core | Transportation Engineering -I
+25-201-0405 | Core | Fluid Mechanics II
+25-201-0406 | Core | Geotechnical Engineering -I
+25-200-0407 | Core | Universal Human Values
+25-201-0408 | Core | Survey Practices Laboratory
+25-201-0409 | Core | Fluid Mechanics Laboratory
+25-201-0410 | Minor | Concrete Technology- Theory and Practice
+25-201-0411 | Minor | MOOC-I: Broad Area- Sustainable Construction Practices
+25-201-0412 | Honours | Advanced Concrete Technology
+25-200-0501A | Core | Numerical and Statistical Methods
+25-201-0502 | Core | Design of Concrete Structures-I
+25-201-0503 | Core | Analysis of Structures -II
+25-201-0504 | Core | Transportation Engineering –II
+25-201-0505 | Core | Geotechnical Engineering -II
+25-201-0510 | Core | Geotechnical Engineering Laboratory
+25-201-0511 | Core | Transportation Engineering Laboratory
+25-201-0512 | Other / MOOC | Internship-II
+25-201-0513 | Minor | MOOC II: Broad Area- Disaster Management
+25-201-0514 | Honours | Subsurface Investigations and Instrumentation
+25-201-0515 | Honours | Research Methodology & IPR
+25-201-0506 | Elective | Precast Construction
+25-201-0507 | Elective | Traffic Engineering
+25-201-0508 | Elective | Engineering Seismology
+25-201-0509 | Elective | Disaster Management
+25-201-0601 | Core | Environmental Engineering –I
+25-201-0602 | Core | Design of Steel Structures
+25-201-0603 | Core | Advanced Methods of Structural Analysis
+25-201-0604 | Core | Water Resources and Irrigation Engineering
+25-201-0605 | Core | Construction Management
+25-201-0610 | Core | Environmental Engineering Laboratory
+25-201-0611 | Core | Mini Project-Architecture Design Studio
+25-201-0612 | Minor | MOOC-III: Broad Area-Building Services Engineering and Planning
+25-201-0613 | Minor | Mini Project
+25-201-0614 | Honours | MOOC-I: Broad Area- Contracts and Legal Aspects in Construction
+25-201-0615 | Honours | MOOC-II: Broad Area- Advanced Foundation Engineering
+25-201-0606 | Elective | Construction Engineering and Materials Management
+25-201-0607 | Elective | Pavement Analysis and Design
+25-201-0608 | Elective | Air Pollution Control and Management
+25-201-0609 | Elective | Machine Learning in Civil Engineering
+25-201-0701 | Core | Environmental Engineering – II
+25-201-0702 | Core | Quantity Surveying and Valuation
+25-201-0703 | Core | Design of Concrete Structures –II
+25-201-0712 | Core | Structural Design Studio
+25-201-0713 | Core | Structural Engineering and Building Technology Laboratory
+25-201-0714 | Core | Entrepreneurship Development
+25-201-0715 | Core | Project –Phase I
+25-201-0716 | Other / MOOC | Internship-III
+25-201-0717 | Honours | MOOC III – Broad Area: Finite Element Methods
+25-201-0704 | Elective | Ground Improvement Techniques
+25-201-0705 | Elective | Bridge Engineering
+25-201-0706 | Elective | River Engineering
+25-201-0707 | Elective | Architecture and Urban Planning
+23-201-0708 | Elective | Modern Construction Materials
+23-201-0709 | Elective | Housing Policy and Planning
+23-201-0710 | Elective | Industrial Waste Engineering and Management
+25-201-0818 | Core | Seminar
+25-201-0819 | Core | Project Phase II
+25-201-0820 | Other / MOOC | Comprehensive Viva Voce
+25-201-0801 | Elective | Design of special Structures
+25-201-0802 | Elective | Building Information Modelling
+25-201-0803 | Elective | Construction Safety and Fire Engineering
+25-201-0804 | Elective | Remote Sensing and GIS
+25-201-0805 | Elective | Construction Economics and Finance
+25-201-0806 | Elective | Retrofitting and Rehabilitation of Structures
+25-201-0807 | Elective | Geo-environmental Engineering
+25-201-0808 | Elective | Design of Hydraulic Structures
+25-201-0821 | Other / MOOC | Internship-IV
+25-201-0809 | Elective | Earthquake Engineering
+25-201-0810 | Elective | Design of Masonry Structures
+25-201-0811 | Elective | Watershed Management
+25-201-0812 | Elective | Solid Waste Management
+25-201-0813 | Elective | Building Services Engineering
+25-201-0814 | Elective | Environmental Impact Assessment
+25-201-0815 | Elective | Sustainable Built Environment
+25-201-0816 | Elective | Experimental Stress Analysis
+25-200-0817 | Elective | Constitutional Law
+
+2025 Computer Science and Engineering
+25-200-0101B | Core | Calculus
+25-200-0102B | Core | Engineering Physics
+25-200-0103B | Core | Introduction to Electronics Devices & Circuits
+25-200-0104B | Core | Introduction to Electrical Engineering
+25-200-0105B | Core | Computer Programming
+25-200-0106B | Core | Soft Skills Development
+25-200-0107B | Core | Computer Programming Laboratory
+25-200-0108B | Core | Basic Electrical Engineering Laboratory
+25-200-0109B | Core | Language Laboratory
+25-200-0110B | Core | NSS/Nature Conservation Activities/Yoga
+25-200-0201B | Core | Linear Algebra & Transform Techniques
+25-200-0202B | Core | Engineering Chemistry
+25-200-0203B | Core | Digital Electronics
+25-200-0204B | Core | Object Oriented Programming in C++
+25-200-0205B | Core | Introduction to Cyber Physical Systems
+25-200-0206B | Core | Environmental and Life Sciences
+25-200-0207B | Core | Digital Electronics Lab
+25-200-0208B | Core | Basic Electronics Lab
+25-200-0301B | Core | Differential Equation and Complex Variables
+25-202-0302 | Core | Computer Architecture and Organization
+25-202-0303 | Core | Discrete Computational Structures
+25-202-0304 | Core | Data Structures and Algorithms
+25-202-0305 | Core | Principles of Programming Languages
+25-202-0306 | Core | Automata Languages and Computations
+25-202-0307 | Core | Data Structures Laboratory
+25-202-0308 | Core | Object Oriented Programming Laboratory
+25-202-0309 | Other / MOOC | Internship-1
+25-202-0310 | Minor | Introduction to Python Programming
+25-200-0401B | Core | Numerical and Statistical Techniques
+25-202-0402 | Core | Operating Systems
+25-202-0403 | Core | Database Management Systems
+25-202-0404 | Core | Data and Computer Communication
+25-202-0405 | Core | Object Oriented Software Engineering
+25-202-0406 | Core | Microprocessors
+25-200-0407 | Core | Universal Human Values
+25-202-0408 | Core | Database Management Systems Laboratory
+25-202-0409 | Core | Operating System Laboratory
+25-202-0410 | Minor | Foundation for Machine Learning
+25-202-0411 | Honours | Python for Machine Learning
+25-202-0501 | Core | Mathematical Foundations for Machine Learning
+25-202-0502 | Core | System Programming
+25-202-0503 | Core | Data Mining
+25-202-0504 | Core | Computer Graphics
+25-202-0505 | Core | Advanced Microprocessors and Embedded Systems
+25-202-0510 | Core | Computer Graphics Laboratory
+25-202-0511 | Core | IoT and Embedded Systems Laboratory
+25-202-0512 | Other / MOOC | Internship-II
+25-202-0513 | Minor | MOOC I Broad Area : Applied Data Science
+25-202-0514 | Honours | Applied Machine Learning
+25-202-0506 | Elective | Web Technologies
+25-202-0507 | Elective | Software Project Management
+25-202-0508 | Elective | Embedded System Design
+25-202-0509 | Elective | Fundamentals of Cyber Security
+25-202-0601 | Core | Computer Networks
+25-202-0602 | Core | Compiler Construction
+25-202-0603 | Core | Analysis and Design of Algorithms
+25-202-0604 | Core | Artificial Intelligence
+25-202-0605 | Core | Cryptography and Network Security
+25-202-0610 | Core | Networks Laboratory
+25-202-0611 | Core | Mini Project
+25-202-0612 | Minor | MOOC II Broad area: Neural Networks and Machine Learning
+25-202-0613 | Honours | Optimization Techniques
+25-202-0614 | Honours | MOOC I Broad area: Recommender Systems
+25-202-0606 | Elective | Neural Networks and Deep Learning
+25-202-0607 | Elective | Internet of Things and Applications
+25-202-0608 | Elective | Biometric Technologies
+25-202-0609 | Elective | Cloud Computing
+25-200-0701 | Core | Principles of Management
+25-202-0702 | Core | Advanced Architecture a n d Parallel Processing
+25-202-0703 | Core | Big Data Analytics
+25-202-0712 | Core | Language Processors Laboratory
+25-202-0713 | Core | Data Analytics Laboratory
+25-202-0714 | Core | Entrepreneurship Development
+25-202-0715 | Core | Project Phase-I
+25-202-0716 | Other / MOOC | Internship-III
+25-202-0717 | Minor | MOOC III Broad area: Deep Learning with Python and Keras
+25-202-0718 | Minor | Mini Project
+25-202-0719 | Honours | MOOC II Reinforcement Learning using Python
+25-202-0704 | Elective | Block Chain Technologies
+25-202-0705 | Elective | Distributed Computing
+25-202-0706 | Elective | Digital Image Processing
+25-202-0707 | Elective | Information Retrieval
+25-202-0818 | Core | Seminar
+25-202-0819 | Core | Project Phase- II
+25-202-0820 | Other / MOOC | Comprehensive Viva Voce
+25-202-0823 | Honours | MOOC III Image Analysis using Deep Learning
+25-202-0821 | Other / MOOC | Internship-IV
+25-202-0801 | Elective | Randomized Algorithms
+25-202-0802 | Elective | Augmented Reality
+25-202-0803 | Elective | Computational Linguistics
+25-202-0804 | Elective | Advanced Graph Theory
+25-202-0805 | Elective | Computer Vision
+25-202-0806 | Elective | Agent Based Intelligent System
+25-202-0807 | Elective | Cloud Security
+25-202-0808 | Elective | Social Network Analysis
+25-202-0809 | Elective | Natural Language Processing
+25-202-0810 | Elective | Generative Artificial Intelligence
+25-202-0811 | Elective | Pattern Recognition
+25-202-0812 | Elective | Real Time Data Analysis
+25-202-0813 | Elective | Advanced Compiler Design and Optimization
+25-202-0814 | Elective | Ethical Hacking
+25-202-0815 | Elective | Cyberspace and Information System Security
+25-202-0816 | Elective | Soft Computing
+25-202-0817 | Elective | Internet of Things
+25-200-0818 | Elective | Constitutional Law
+
+2025 Electrical and Electronics Engineering
+25-200-0101B | Core | Calculus
+25-200-0102B | Core | Engineering Physics
+25-200-0103B | Core | Introduction to Electronic devices & Circuits
+25-200-0104B | Core | Introduction to Electrical Engineering
+25-200-0105B | Core | Computer programming
+25-200-0106B | Core | Soft Skills Development
+25-200-0107B | Core | Computer Programming Laboratory
+25-200-0108B | Core | Basic Electrical Engineering Laboratory
+25-200-0109B | Core | Language Laboratory
+25-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+25-200-0201B | Core | Linear Algebra & Transform Techniques
+25-200-0202B | Core | Engineering Chemistry
+25-200-0203B | Core | Digital Electronics
+25-200-0204B | Core | Object Oriented Programming in C++
+25-200-0205B | Core | Introduction to Cyber Physical Systems
+25-200-0206B | Core | Environmental and Life Sciences
+25-200-0207B | Core | Digital electronics Laboratory
+25-200-0208B | Core | Basic Electronics Laboratory
+25-200-0301B | Core | Differential Equations and Complex Variables
+25-209-0302 | Core | Electrical Machines-I
+25-209-0303 | Core | Circuits and Networks
+25-209-0304 | Core | Measurements and Instrumentation
+25-209-0305 | Core | Analog Integrated Circuits I
+25-209-0306 | Core | Microprocessor and Microcontroller Based systems
+25-209-0307 | Core | Measurements and Instrumentation Laboratory
+25-209-0308 | Core | Cyber Physical Systems Laboratory
+25-209-0309 | Other / MOOC | Internship-1
+25-209-0310 | Minor | Fundamentals of Electrical Machines
+25-209-0311 | Minor | Control System for Smart Mobility
+25-200-0401B | Core | Numerical and Statistical Techniques
+25-209-0402 | Core | Signals and Systems
+25-209-0403 | Core | Electrical Machines-II
+25-209-0404 | Core | Power Electronics
+25-209-0405 | Core | Electro Magnetic Theory
+25-209-0406 | Core | Analog Integrated Circuits II
+25-200-0407 | Core | Universal Human Values
+25-209-0408 | Core | Electrical Machines Laboratory -I
+25-209-0409 | Core | Analog Integrated Circuits Laboratory
+25-209-0410 | Minor | MOOC-I : Broad Area – Power Electronics and Drives
+25-209-0411 | Honours | Digital simulation of Power Electronic Systems
+25-209-0412 | Honours | MOOC-I: Broad Area - Advanced Digital System design
+25-209-0501 | Core | Power Semiconductor Drives
+25-209-0502 | Core | Control Systems I
+25-209-0503 | Core | Renewable Energy Sources
+25-209-0504 | Core | Digital Signal Processing
+25-209-0505 | Core | Power Systems-I
+25-209-0510 | Core | Power Electronics Laboratory
+25-209-0511 | Core | Electrical Machines Laboratory -II
+25-209-0512 | Other / MOOC | Internship-II
+25-209-0513 | Minor | MOOC-II Broad Area - Communication Systems for e- Mobility
+25-209-0514 | Honours | Design of Solar Photovoltaic Systems.
+25-209-0515 | Honours | MOOC - II Broad Area- Advanced Power Electronics and Control
+25-209-0506 | Elective | Industrial Automation
+25-209-0507 | Elective | Special Electric Machines
+25-209-0508 | Elective | Electrical Safety
+25-209-0509 | Elective | Data Structures and Algorithms
+25-209-0601 | Core | Power Systems-II
+25-209-0602 | Core | Control Systems-II
+25-209-0603 | Core | Electric Vehicles
+25-209-0604 | Core | Machine Learning
+25-209-0605 | Core | VLSI design
+25-209-0610 | Core | Mini Project
+25-209-0611 | Core | Power Systems Laboratory
+25-209-0612 | Minor | MOOC-III Broad Area: Fundamentals of Electric Vehicles
+25-209-0613 | Minor | Mini project (Minor)
+25-209-0614 | Honours | MOOC-III Broad Area - Research Methodology
+25-209-0606 | Elective | Big Data Analytics
+25-209-0607 | Elective | Power Quality
+25-209-0608 | Elective | Cryptography and Network Security
+25-209-0609 | Elective | Distributed Generation and Control
+25-200-0701 | Core | Principles of Management
+25-209-0702 | Core | Electrical System Design
+25-209-0703 | Core | Communication Engineering
+25-209-0708 | Core | Computer Aided Design Laboratory
+25-209-0709 | Core | Control Systems Laboratory
+25-209-0710 | Core | Entrepreneurship Development
+25-209-0711 | Core | Project Phase I
+25-209-0712 | Other / MOOC | Internship-III
+25-209-0713 | Honours | Power System Operation and Control
+25-209-0704 | Elective | Introduction to Unmanned Aerial Vehicles
+25-209-0705 | Elective | Smart Grid Technologies and Applications
+25-209-0706 | Elective | Soft Computing Techniques
+25-209-0707 | Elective | HVDC and FACTS
+25-209-0818 | Core | Seminar
+25-209-0819 | Core | Project Phase II
+25-209-0820 | Other / MOOC | Comprehensive Viva Voce
+25-209-0821 | Other / MOOC | Internship-IV
+25-209-0801 | Elective | Energy Storage Systems
+25-209-0802 | Elective | Robotics and Automation
+25-209-0803 | Elective | Cyber Security
+25-209-0804 | Elective | Energy Auditing and Analysis
+25-209-0805 | Elective | Electrical Engineering Materials
+25-209-0806 | Elective | Digital Image Processing
+25-209-0807 | Elective | Restructured Power Systems
+25-209-0808 | Elective | Sustainability for Engineers
+25-209-0809 | Elective | Process control
+25-209-0810 | Elective | Computer Communication and Networking
+25-209-0811 | Elective | Illumination Technology
+25-209-0812 | Elective | Block chain technology
+25-209-0816 | Elective | and
+25-209-0813 | Elective | Statistical Methods for Engineers
+25-209-0814 | Elective | Self-Awareness and integral development
+25-209-0815 | Elective | Biomedical Instrumentation
+25-200-0817 | Elective | Constitutional Law
+25-209-0717 | Honours | Power System Operation and Control
+
+2025 Electronics and Communication Engineering
+25-200-0101B | Core | Calculus
+25-200-0102B | Core | Engineering Physics
+25-200-0103B | Core | Introduction to Electronics devices & Circuits
+25-200-0104B | Core | Introduction to Electrical Engineering
+25-200-0105B | Core | Computer programming
+25-200-0106B | Core | Soft Skills Development
+25-200-0107B | Core | Computer Programming Laboratory
+25-200-0108B | Core | Basic Electrical Engineering laboratory
+25-200-0109B | Core | Language Laboratory
+25-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+25-200-0201B | Core | Linear Algebra & Transform Techniques
+25-200-0202B | Core | Engineering Chemistry
+25-200-0203B | Core | Digital Electronics
+25-200-0204B | Core | Object Oriented Programming in C++
+25-200-0205B | Core | Introduction to Cyber Physical Systems
+25-200-0206B | Core | Environmental and Life Sciences
+25-200-0207B | Core | Digital Electronics Lab
+25-200-0208B | Core | Basic Electronics Lab
+25-200-0301B | Core | Differential Equations and Complex Variables
+25-203-0302 | Core | Network Theory
+25-203-0303 | Core | Electronic Circuits
+25-203-0304 | Core | Digital System Design
+25-203-0305 | Core | Microprocessors and Microcontrollers
+25-203-0306 | Core | Solid State Devices
+25-203-0307 | Core | Electronic Circuits Laboratory
+25-203-0308 | Core | Digital Systems & Programming Laboratory
+25-203-0309 | Other / MOOC | Internship-1
+25-203-0310 | Minor | MOOC 1 –Broad area: Machine Learning
+25-200-0401B | Core | Numerical and Statistical Techniques
+25-203-0402 | Core | Analog integrated Circuits
+25-203-0403 | Core | Signals & Systems
+25-203-0404 | Core | Electromagnetic Theory
+25-203-0405 | Core | Introduction to Communication Engineering
+25-203-0406 | Core | Python for Machine Learning Applications
+25-200-0407 | Core | Universal Human Values
+25-203-0408 | Core | Mini Project
+25-203-0409 | Core | Analog Integrated Circuit Laboratory
+25-203-0410 | Minor | Signal Processing
+25-203-0411 | Minor | MOOC 2 –Broad area: Sensors and Actuators
+25-203-0412 | Minor | MOOC 1: Microelectronic fabrication process
+25-203-0501 | Core | Embedded Systems
+25-203-0502 | Core | Microwave Engineering
+25-203-0503 | Core | Digital Communication Engineering
+25-203-0504 | Core | VLSI design
+25-203-0505 | Core | Digital Signal Processing
+25-203-0510 | Core | Digital Signal Processing Laboratory
+25-203-0511 | Core | Communication Laboratory
+25-203-0512 | Other / MOOC | Internship-II
+25-203-0513 | Minor | Principles of Communication
+25-203-0514 | Minor | MOOC 3 –Broad area: Embedded Systems
+25-203-0515 | Honours | Low Power VLSI
+25-203-0506 | Elective | FPGA Based System Design using Verilog HDL
+25-203-0507 | Elective | Power Electronics
+25-203-0508 | Elective | Computer Organization and Architecture
+25-203-0509 | Elective | Optical Fiber Communication
+25-203-0601 | Core | Information theory and Coding
+25-203-0602 | Core | Digital Image Processing
+25-203-0603 | Core | Control System
+25-203-0604 | Core | Antenna Theory
+25-203-0613 | Core | Minor Project based on embedded systems
+25-203-0614 | Minor | Microwave Engineering Laboratory
+25-203-0615 | Minor | Mini Project
+25-203-0616 | Honours | Digital Image Forensics
+25-203-0617 | Honours | MOOC 2: Circuit Analysis for analog designers
+25-203-0605 | Elective | Introduction to Machine Learning
+25-203-0606 | Elective | Satellite Communication
+25-203-0607 | Elective | Flexible Electronics
+25-203-0608 | Elective | Electronic Measurements & Instrumentation
+25-203-0609 | Elective | Advanced Digital System Design
+25-203-0610 | Elective | Communication Systems
+25-203-0611 | Elective | Non-Conventional Sources of Energy
+25-203-0612 | Elective | MEMS and NEMS
+25-200-0701 | Core | Principles of Management
+25-203-0702 | Core | Wireless Communication
+25-203-0714 | Core | Entrepreneurship Development
+25-203-0715 | Core | Seminar
+25-203-0716 | Core | Project phase I
+25-203-0717 | Other / MOOC | Internship-III
+25-203-0718 | Honours | Radar Signal Processing
+25-203-0719 | Honours | MOOC 3: Wireless Sensor Networks
+25-203-0703 | Elective | IoT based System Design
+25-203-0704 | Elective | Computational Electromagnetics
+25-203-0705 | Elective | Device Modelling
+25-203-0706 | Elective | Adaptive Signal Processing
+25-203-0707 | Elective | Digital Integrated Circuit Design
+25-203-0708 | Elective | Deep learning for Computer Vision
+25-203-0709 | Elective | 5G Communication Techniques
+25-203-0710 | Elective | RF Circuit Design
+25-203-0711 | Elective | Designing with ARM Microcontroller
+25-203-0712 | Elective | Electronic Product Design
+25-203-0713 | Elective | Intellectual Property Rights
+25-203-0813 | Core | Project phase II
+25-203-0814 | Other / MOOC | Comprehensive Viva Voce
+25-203-0815 | Other / MOOC | Internship-IV
+25-203-0805 | Elective | Multimedia Communication System
+25-203-0806 | Elective | Electromagnetic Interference and Compatibility
+25-203-0807 | Elective | ASIC Design
+25-203-0808 | Elective | Electric Vehicle Design
+25-203-0809 | Elective | Artificial Intelligence & Robotics
+25-203-0810 | Elective | Multirate signal processing
+25-203-0811 | Elective | Optimization Techniques & Algorithm
+25-203-0812 | Elective | Bio-Informatics
+25-200-0817 | Elective | Constitutional Law
+25-203-0801 | Elective | Computer Communication and Networking
+25-203-0802 | Elective | Systems Engineering
+25-203-0803 | Elective | Neuro-Fuzzy Systems
+25-203-0804 | Elective | Memory and Interconnects
+
+2025 Information Technology
+25-200-0101B | Core | Calculus
+25-200-0102B | Core | Engineering Physics
+25-200-0103B | Core | Introduction to Electronics devices & Circuits
+25-200-0104B | Core | Introduction to Electrical Engineering
+25-200-0105B | Core | Computer programming
+25-200-0106B | Core | Soft Skills Development
+25-200-0107B | Core | Computer Programming Laboratory
+25-200-0108B | Core | Basic Electrical Engineering laboratory
+25-200-0109B | Core | Language Laboratory
+25-200-0110B | Core | NSS/Nature conservation Activities/Yoga
+25-200-0201B | Core | Linear Algebra & Transform Techniques
+25-200-0202B | Core | Engineering Chemistry
+25-200-0203B | Core | Digital Electronics
+25-200-0204B | Core | Object Oriented Programming in C++
+25-200-0205B | Core | Introduction to Cyber Physical Systems
+25-200-0206B | Core | Environmental and Life Sciences
+25-200-0207B | Core | Digital Electronics Lab
+25-200-0208B | Core | Basic Electronics Lab
+25-200-0301B | Core | Differential Equations and Complex Variables
+25-204-0302 | Core | Internet Programming
+25-204-0303 | Core | Discrete Computational Structures
+25-204-0304 | Core | Database Management Systems
+25-204-0305 | Core | Data Structures and Algorithms in C++
+25-204-0306 | Core | Computer Organization & Architecture
+25-204-0307 | Core | Hardware Design & CPS Laboratory
+25-204-0308 | Core | Data Structures in C++ Laboratory
+25-204-0309 | Other / MOOC | Internship-I
+25-204-0310 | Minor | Foundations of Data Management and Structures.
+25-200-0401B | Core | Numerical and Statistical Techniques
+25-204-0402 | Core | Data Communication
+25-204-0403 | Core | Operating Systems
+25-204-0404 | Core | Software Engineering
+25-204-0405 | Core | Formal Languages and Automata Theory
+25-204-0406 | Core | Design and Analysis of Algorithms
+25-200-0407 | Core | Universal Human Values
+25-204-0408 | Core | Operating Systems Lab
+25-204-0409 | Core | Mini Project– DBMS based
+25-204-0410 | Minor | MOOC1: Broad Area: Introduction to Data Communications and Networking
+25-204-0411 | Honours | Computational Thinking
+25-204-0501 | Core | Compiler Design
+25-204-0502 | Core | Software Design and Architecture
+25-204-0503 | Core | Internet of Things
+25-204-0504 | Core | Big Data Analytics
+25-204-0505 | Core | Internet Architecture & Design
+25-204-0510 | Core | Networking & Edge Computing Lab
+25-204-0511 | Core | Software Engineering Lab
+25-204-0512 | Other / MOOC | Internship-II
+25-204-0513 | Minor | Big Data Analytics and Machine Learning
+25-204-0514 | Minor | MOOC2: Broad Area: Web Designing Technologies
+25-204-0515 | Honours | Research Methodology and Intellectual Property Rights
+25-204-0516 | Honours | MOOC 1 Broad Area: Data Engineering and Analytics
+25-204-0506 | Elective | Augmented Reality
+25-204-0507 | Elective | Digital marketing
+25-204-0508 | Elective | Digital Canvas
+25-204-0509 | Elective | Artificial Intelligence & Machine Learning
+25-204-0601 | Core | Agile Project Methodology
+25-204-0602 | Core | Data Security and Cryptography
+25-204-0603 | Core | Deep Learning
+25-204-0604 | Core | Cloud Computing
+25-204-0605 | Core | Design and Development Mobile Application
+25-204-0610 | Core | Cloud and Data Analytics Laboratory
+25-204-0611 | Core | Mini Project – Mobile App Development
+25-204-0612 | Minor | MOOC Broad Area: Cloud Computing
+25-204-0613 | Minor | Mini Project: Cloud Computing Project for Big Data Analytics
+25-204-0614 | Honours | Optimization Techniques
+25-204-0615 | Honours | MOOC Broad Area: Business AI
+25-204-0606 | Elective | DevOps Engineering
+25-204-0607 | Elective | Mobile Computing Technology
+25-204-0608 | Elective | Recommender System
+25-204-0609 | Elective | Mining of Massive Datasets
+25-204-0701 | Core | Financial Management & E-banking
+25-204-0702 | Core | Design Thinking and Innovations
+25-204-0703 | Core | Computer Graphics and Visual Computing
+25-204-0712 | Core | Computer Graphics Laboratory
+25-204-0713 | Core | Mini Project – Multimedia Project
+25-204-0714 | Core | Entrepreneurship Development
+25-204-0715 | Core | Project Phase I
+25-204-0716 | Other / MOOC | Internship-III
+25-204-0717 | Honours | MOOC Broad Area: AI Ethics
+25-204-0704 | Elective | Industrial Management
+25-204-0705 | Elective | Generative AI
+25-204-0706 | Elective | Quantum Computing
+25-204-0707 | Elective | Prompt Engineering
+25-204-0818 | Core | Seminar
+25-204-0819 | Core | Project Phase - II
+25-204-0820 | Other / MOOC | Comprehensive Viva Voce
+25-204-0821 | Other / MOOC | Internship-IV
+25-204-0801 | Elective | Block Chain Technology
+25-204-0802 | Elective | Robotic Process Automation
+25-204-0803 | Elective | Patents and Intellectual Property Rights
+25-204-0804 | Elective | Cyber Laws and Information Security
+25-204-0805 | Elective | Software Quality and Testing
+25-204-0806 | Elective | Electronic Business and Services
+25-204-0807 | Elective | Research Methodology
+25-204-0808 | Elective | Cognitive Computing
+25-204-0809 | Elective | Digital Twin Technology
+25-204-0810 | Elective | Wireless Networking
+25-204-0811 | Elective | Computer Vision and Transformers
+25-204-0812 | Elective | Real Time System
+25-204-0813 | Elective | Software Project Management
+25-204-0814 | Elective | Social Computing
+25-204-0815 | Elective | Ethical Hackings
+25-204-0816 | Elective | ARM Processor Technology
+25-200-0817 | Elective | Constitutional Law
+
+2025 Mechanical Engineering
+25-200-0101A | Core | Calculus
+25-200-0102A | Core | Engineering Chemistry
+25-200-0103A | Core | Engineering Graphics
+25-200-0104A | Core | Basic Civil Engineering
+25-200-0105A | Core | Basic Mechanical Engineering
+25-200-0106A | Core | Environmental and Life Sciences
+25-200-0107A | Core | Civil Engineering Workshop
+25-200-0108A | Core | Mechanical Engineering Workshop
+25-200-0201A | Core | Computer Programming and Problem Solving
+25-200-0202A | Core | Engineering Physics
+25-200-0203A | Core | Engineering Mechanics
+25-200-0204A | Core | Basic Electrical Engineering
+25-200-0205A | Core | Basic Electronics Engineering
+25-200-0206A | Core | Soft Skills Development
+25-200-0207A | Core | Computer Programming Laboratory
+25-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+25-200-0209A | Core | Language Laboratory
+25-200-0210A | Core | NSS/Nature Conservation Activities/Yoga
+25-200-0301A | Core | Linear Algebra and Transform Techniques
+25-205-0302 | Core | Electrical Technology
+25-205-0303 | Core | Mechanics of Solids
+25-205-0304 | Core | Fluid Mechanics and Hydraulic Machinery
+25-205-0305 | Core | Metallurgy and Materials Science
+25-205-0306 | Core | Machine Drawing
+25-205-0307 | Core | Strength of Materials Laboratory
+25-205-0308 | Core | Fluid Mechanics Laboratory
+25-205-0309 | Other / MOOC | Internship-I
+25-205-0310 | Minor | Computer-Aided Machine Drawing
+25-205-0311 | Minor | Introduction to Materials and Processing
+25-200-0401A | Core | Complex Variables and Partial Differential Equations
+25-205-0402 | Core | Metrology and Instrumentation
+25-205-0403 | Core | Mechatronics
+25-205-0404 | Core | Applied Thermodynamics
+25-205-0405 | Core | Principles of Management and Industrial Engineering
+25-205-0406 | Core | Manufacturing Processes
+25-200-0407 | Core | Universal Human Values
+25-205-0408 | Core | Metrology and Automation Laboratory
+25-205-0409 | Core | Hydraulic Machinery Laboratory
+25-205-0410 | Minor | MOOC: Broad Area- Thermal and Fluid Engineering
+25-205-0411 | Honours | Multibody Dynamics
+25-205-0412 | Honours | MOOC: Broad Area- Advanced Thermal and Fluid Engineering
+25-200-0501A | Core | Numerical and Statistical Methods
+25-205-0502 | Core | Mechanics of Machinery
+25-205-0503 | Core | Machine Tools
+25-205-0504 | Core | Thermal Engineering
+25-205-0505 | Core | Advanced Manufacturing Technology
+25-205-0510 | Core | Computational Methods Laboratory
+25-205-0511 | Core | Machine Shop- I
+25-205-0512 | Other / MOOC | Internship- II
+25-205-0513 | Minor | MOOC: Broad Area- Mechanical Design and Development
+25-205-0514 | Honours | Theory of Plasticity and Metal Forming
+25-205-0515 | Honours | MOOC: Broad Area- Advanced Manufacturing
+25-205-0506 | Elective | Additive Manufacturing
+25-205-0507 | Elective | Operations Management
+25-205-0508 | Elective | Advanced Thermodynamics
+25-205-0509 | Elective | Advanced Mechanics of Solids
+25-205-0601 | Core | Dynamics of Machinery
+25-205-0602 | Core | Design of Machine Elements- I
+25-205-0603 | Core | Compressible Fluid Flow
+25-205-0604 | Core | Heat and Mass Transfer
+25-205-0605 | Core | Computer-Aided Design and Analysis
+25-205-0610 | Core | Machine Shop- II
+25-205-0611 | Core | Thermal Engineering Laboratory
+25-205-0612 | Minor | MOOC: Broad Area- Manufacturing and Production Management
+25-205-0613 | Minor | Mini Project
+25-205-0614 | Honours | MOOC: Broad Area- Advanced Design and Analysis
+25-205-0606 | Elective | Advanced Fluid Mechanics
+25-205-0607 | Elective | Artificial Intelligence and Machine Learning for Mechanical Engineers
+25-205-0608 | Elective | Finite Element Methods for Engineers
+25-205-0609 | Elective | Quality Engineering and Management
+25-205-0701 | Core | Refrigeration and Air Conditioning
+25-205-0702 | Core | Vibration and Noise Control
+25-205-0703 | Core | Design of Machine Elements II
+25-205-0712 | Core | Heat and Mass Transfer Laboratory
+25-205-0713 | Core | CAD and Analysis Laboratory
+25-205-0714 | Core | Entrepreneurship Development
+25-205-0715 | Core | Project Phase I
+25-205-0716 | Other / MOOC | Internship-III
+25-205-0717 | Honours | Introduction to Statistical Thermodynamics and Molecular Dynamics
+25-205-0704 | Elective | Automobile Engineering
+25-205-0705 | Elective | Robot Kinematics and Dynamics
+25-205-0706 | Elective | Supply Chain Management
+25-205-0707 | Elective | Aerospace Engineering
+25-205-0818 | Core | Seminar
+25-205-0819 | Core | Project Phase- II
+25-205-0820 | Other / MOOC | Comprehensive Viva Voce
+25-205-0821 | Other / MOOC | Internship-IV
+25-205-0801 | Elective | Mechanical Behaviour of Materials
+25-205-0802 | Elective | Operations Research
+25-205-0803 | Elective | Cryogenic Engineering
+25-205-0804 | Elective | Hydraulic and Pneumatic Drives
+25-205-0805 | Elective | Materials Management
+25-205-0806 | Elective | Nano Technology and Surface Engineering
+25-205-0807 | Elective | Convection and Two-Phase Flows
+25-205-0808 | Elective | Propulsion Engineering
+25-205-0809 | Elective | Energy Engineering
+25-205-0810 | Elective | Nondestructive Testing Techniques
+25-205-0811 | Elective | Computational Fluid Dynamics
+25-205-0812 | Elective | Mechanical Estimation and Costing
+25-205-0813 | Elective | Corrosion Engineering
+25-205-0814 | Elective | Engineering Economics, Estimation and Costing
+25-205-0815 | Elective | Renewable Energy Engineering
+25-205-0816 | Elective | Smart Materials
+25-200-0817 | Elective | Constitutional Law
+
+2025 Safety and Fire Engineering
+25-200-0101A | Core | Calculus
+25-200-0102A | Core | Engineering Chemistry
+25-200-0103A | Core | Engineering Graphics
+25-200-0104A | Core | Basic Civil Engineering
+25-200-0105A | Core | Basic Mechanical Engineering
+25-200-0106A | Core | Environmental and Life Sciences
+25-200-0107A | Core | Civil Engineering Workshop
+25-200-0108A | Core | Mechanical Engineering Workshop
+25-200-0201A | Core | Computer Programming and Problem Solving
+25-200-0202A | Core | Engineering Physics
+25-200-0203A | Core | Engineering Mechanics
+25-200-0204A | Core | Basic Electrical Engineering
+25-200-0205A | Core | Basic Electronics Engineering
+25-200-0206A | Core | Soft Skills Development
+25-200-0207A | Core | Computer Programming Laboratory
+25-200-0208A | Core | Basic Electrical and Electronics Engineering Laboratory
+25-200-0209A | Core | Language Laboratory
+25-200-0210A | Core | NSS/Nature Conservation Activities/Yoga
+25-200-0301A | Core | Linear Algebra & Transform Techniques
+25-206-0302 | Core | Chemical Process Principles
+25-206-0303 | Core | Engineering Fluid Mechanics and Introduction to CFD
+25-206-0304 | Core | Fire Engineering Fundamentals
+25-206-0305 | Core | Occupational Safety and Industrial Hygiene
+25-206-0306 | Core | Principles of Safety Management
+25-206-0307 | Core | Fluid Mechanics and Machinery Laboratory
+25-206-0308 | Core | Industrial Hygiene Laboratory
+25-206-0309 | Other / MOOC | Internship-1
+25-206-0310 | Minor | Principles of Health, Safety and Environmental Management (class room)
+25-200-0401A | Core | Complex Variables and Partial Differential Equations
+25-206-0402 | Core | Heat Transfer Operations
+25-206-0403 | Core | Strength of Materials
+25-206-0404 | Core | Planning and Design of Fire Protection Systems
+25-206-0405 | Core | Electrical Technology and Safety
+25-206-0406 | Core | Manufacturing Processes
+25-200-0407 | Core | Universal Human Values HSM C
+25-206-0408 | Core | Strength of Materials Laboratory
+25-206-0409 | Core | Electrical Technology Laboratory
+25-206-0410 | Minor | Fire Protection Engineering (class room)
+25-206-0411 | Minor | MOOC I (Broad area: Safety Engineering and Management)
+25-206-0412 | Honours | Soft computing Techniques for Safety Engineering ( class room)
+25-206-0413 | Honours | MOOC I
+25-200-0501A | Core | Numerical and Statistical Methods
+25-206-0502 | Core | Mass Transfer Operations
+25-206-0503 | Core | Principles of Engineering Design
+25-206-0504 | Core | Structural Fire Safety
+25-206-0505 | Core | Chemical Technology and Reaction Engineering
+25-206-0510 | Core | Computer Applications in Safety and Fire Engineering Laboratory I
+25-206-0511 | Core | Fire Safety Training
+25-206-0512 | Other / MOOC | Internship-II
+25-206-0513 | Minor | MOOC II (Broad area: Occupational health and Environmental management)
+25-206-0514 | Honours | Research methodology and IPR
+25-206-0515 | Honours | MOOC II 3 100
+25-206-0506 | Elective | Aviation Safety and Safety of Space Missions
+25-206-0507 | Elective | Hazard Control in Manufacturing
+25-206-0508 | Elective | Safety in Fireworks Industry
+25-206-0509 | Elective | Introduction to process plant security
+25-206-0601 | Core | Legal Aspects of HSE
+25-206-0602 | Core | IOT based Process Instrumentation and Control
+25-206-0603 | Core | Chemical Process Safety
+25-206-0604 | Core | Life Safety in Building Fire
+25-206-0605 | Core | Environmental Engineering and Management
+25-206-0610 | Core | Computer Applications in Safety and Fire Engineering Laboratory II
+25-206-0611 | Core | Machine Shop
+25-206-0612 | Minor | Mini Project -
+25-206-0613 | Minor | MOOC II (Broad area: Fire Engineering)
+25-206-0614 | Honours | MOOC III
+25-206-0606 | Elective | Safety in Petroleum and Petrochemical Industries
+25-206-0607 | Elective | Food and Bio-safety
+25-206-0608 | Elective | Fault Detection and Diagnosis
+25-206-0609 | Elective | Explosive Engineering and Safety
+25-206-0701 | Core | Hazard Identification and Risk Assessment
+25-206-0702 | Core | Disaster Management
+25-206-0703 | Core | Safety in Construction
+25-206-0712 | Core | Chemical and Environmental Engineering Laboratory
+25-206-0713 | Core | Fire Engineering Laboratory
+25-206-0714 | Core | Entrepreneurship Development
+25-206-0715 | Core | Project Phase I
+25-206-0716 | Other / MOOC | Internship-III
+25-206-0717 | Honours | Dynamic Risk Analysis (class room)
+25-206-0704 | Elective | HSE Aspects of Fertiliser Industry
+25-206-0705 | Elective | Transportation Systems and Safety
+25-206-0706 | Elective | Principles of Industrial Management
+25-206-0707 | Elective | Industrial Ecology
+25-206-0818 | Core | Seminar
+25-206-0819 | Core | Project Phase II
+25-206-0820 | Other / MOOC | Comprehensive Viva Voce
+25-206-0821 | Other / MOOC | Internship-IV
+25-206-0801 | Elective | Advanced Safety Engineering and Management
+25-206-0802 | Elective | Functional Safety Engineering
+25-206-0803 | Elective | Incident Investigation Techniques
+25-206-0804 | Elective | System Safety Engineering
+25-206-0805 | Elective | Human Factors Engineering
+25-206-0806 | Elective | Operations Research
+25-206-0807 | Elective | Advanced Fire Dynamics
+25-206-0808 | Elective | Environmental Risk and Impact Assessment
+25-206-0809 | Elective | Introduction to Occupational Epidemiology
+25-206-0810 | Elective | Quality Management Systems and Procedures
+25-206-0811 | Elective | Applications of IOT and AI in safety engineering
+25-206-0812 | Elective | Reliability Engineering
+25-206-0816 | Elective | and
+25-206-0813 | Elective | Non-destructive Testing Methods
+25-206-0814 | Elective | Automobile engineering and safety
+25-206-0815 | Elective | Safety, Fire and Environmental Management
+25-200-0817 | Elective | Constitutional Law

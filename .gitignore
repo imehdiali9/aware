@@ -26,6 +26,16 @@ work/*.log
 *.apk
 *.aab
 
+# Python backend & syllabus PDFs
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+work/android/server/data/
+*.sqlite3*
+.env
+work/syllabus/*.pdf
+
 # OS generated files
 .DS_Store
 Thumbs.db

@@ -15,7 +15,7 @@ private fun previewData(): AppData {
 @Preview(name="01 Introduction",showBackground=true,widthDp=400,heightDp=850)
 @Composable private fun IntroductionPreview(){PresentTheme{ProfileForm(Profile(),true,onSave={})}}
 @Preview(name="02 Day",showBackground=true,widthDp=400,heightDp=850)
-@Composable private fun DayPreview(){PresentTheme{DayScreen(previewData(),{}, {}, {})}}
+@Composable private fun DayPreview(){PresentTheme{DayScreen(previewData(),{}, {}, {}, {})}}
 @Preview(name="03 Subjects",showBackground=true,widthDp=400,heightDp=850)
 @Composable private fun SubjectsPreview(){PresentTheme{SubjectsScreen(previewData(),{})}}
 @Preview(name="04 Week",showBackground=true,widthDp=400,heightDp=850)

@@ -1,0 +1,7 @@
+{$AWARE_DOMAIN} {
+    request_body {
+        max_size 4200KB
+    }
+    header Strict-Transport-Security "max-age=31536000"
+    reverse_proxy aware:8000
+}

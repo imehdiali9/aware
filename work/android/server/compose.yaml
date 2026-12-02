@@ -1,0 +1,31 @@
+services:
+  aware:
+    build: .
+    restart: unless-stopped
+    volumes:
+      - attendance:/app/data
+    # Intentionally no public port: only the TLS proxy can reach this service.
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/health', timeout=3)"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+  caddy:
+    image: caddy:2
+    restart: unless-stopped
+    environment:
+      AWARE_DOMAIN: ${AWARE_DOMAIN:?Set AWARE_DOMAIN in .env}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - certificates:/data
+      - caddy_config:/config
+    depends_on:
+      aware:
+        condition: service_healthy
+volumes:
+  attendance:
+  certificates:
+  caddy_config:
